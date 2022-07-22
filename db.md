@@ -1,0 +1,1 @@
+![](https://github.com/zerotume/full-clone-hengAirBnB/raw/master/dbSchema.JPG)
