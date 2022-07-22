@@ -6,5 +6,5 @@
 
 
 ## Document of 2 MVP Features:
-
+[Feature Document](https://github.com/zerotume/full-clone-hengAirBnB/wiki/Features)
 
