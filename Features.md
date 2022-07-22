@@ -11,8 +11,8 @@
       "username":"catuser1",
       "firstName":"Meowone",
       "lastName":"Cat",
-      "createdAt":SQL TIMESTAMP,
-      "updatedAt":SQL TIMESTAMP,
+      "createdAt":"2022-07-22T20:10:54.000Z",
+      "updatedAt":"2022-07-22T20:10:54.000Z",
     }
   },
   "Spots": {
