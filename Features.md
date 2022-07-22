@@ -59,6 +59,8 @@
 }
 ```
 
+***
+
 ## Spot CRUD
 ### READ all spots:
   * User can see all spots on the spots page.
@@ -88,6 +90,8 @@
 ### DELETE a spot:
   * User can delete any of owned spots.
   * A successful message will be returned and leads the user to the spots page.
+
+***
 
 ## Booking CRUD
 
