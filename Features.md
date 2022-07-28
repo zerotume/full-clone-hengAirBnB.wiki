@@ -145,6 +145,24 @@
 
 ***
 
+## User Authentication
+### Sign Up:
+
+  * User can sign up a new account.
+  * User should provide its email, username, first name, last name, password to create a new account.
+  * Confirm password must be same to password.
+
+### Log in:
+  * User can log in to its account.
+  * User have to provide a valid creadential, it could be the email or the username.
+  * Only logged in users can access certain features, like spot details, booking lists.
+
+### Log out:
+  * User can log out from its account.
+  * If the user logged out at a page requires the authentication, the page will give an warning that "you are not logged in".
+
+***
+
 ## Spot CRUD
 ### READ all spots:
   * User can see all spots on the spots page.
