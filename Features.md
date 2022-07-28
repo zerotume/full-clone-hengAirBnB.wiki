@@ -38,23 +38,107 @@
                 //...
             }
         },
+        "currentSpot":{
+                "Owner":
+                    {
+                        "firstName": "Meowone",
+                        "id": 1,
+                        "lastName": "Cat"
+                    },
+                "address": "Rd Orange Cat 2",
+                "avgStarRating": 4,
+                "city": "Cattown",
+                "country": "Nation of Cat",
+                "createdAt": "2022-07-27T19:35:35.000Z",
+                "description": "Cattown Feast House has a lot of human serving can food everyday!",
+                "id": 4,
+                "images": [
+                            "https://attach.setn.com/newsimages/2021/07/03/3214952-PH.jpg",
+                            "https://www.indy100.com/media-library/image.jpg?id=28042782&width=1245&quality=85&coordinates=111%2C0%2C111%2C0&height=700"
+                        ],
+                "lat": 11.1111112,
+                "lng": 111.1111112,
+                "name": "Cattown Feast House",
+                "numReviews": 1,
+                "ownerId": 1,
+                "price": 112,
+                "state": "CT",
+                "updatedAt": "2022-07-27T19:35:35.000Z"
+        },
         //...
+        "mySpots":{
+                    "1":
+                        {
+                            "id": 1,
+                            "ownerId": 1,
+                            "address": "Rd Orange Cat 1",
+                            "city": "Cattown",
+                            "state": "CT",
+                            "country": "Nation of Cat",
+                            "lat": 11.1111111,
+                            "lng": 111.1111111,
+                            "name": "Cattown Vella",
+                            "description": "Best gathering place for cats in Cattown",
+                            "price": 111,
+                            "createdAt": "2020-07-22T20:10:54.000Z",
+                            "updatedAt": "2020-07-22T20:10:54.000Z",
+                            "previewImage":
+                                {
+                                    "6":{
+                                        "id": 6,
+                                        "url": "https://backofthebrain.files.wordpress.com/2012/06/many-cats-in-the-room.jpg"
+                                    },
+                                },
+                        },
+                    //...
+                "mySpotsArray":
+                    [
+                        //...
+                    ]
+        },
+        "SpotsArray":[
+            //...
+        ]
     },
     "Bookings": {
-        "1":{
-            "started":true
-            "id": 1,
-            "startDate": "2021-01-02",
-            "endDate": "2021-01-10",
-            "spotId": 2,
-            "userId": 1,
-            "createdAt": "2020-07-22T20:10:54.000Z",
-            "updatedAt": "2020-07-22T20:10:54.000Z",
-            "Spot": {
-                "id": 2,
+        "myBookings":{
+                "1":{
+                "started":true,
+                "id": 1,
+                "startDate": "2021-01-02",
+                "endDate": "2021-01-10",
+                "spotId": 2,
+                "userId": 1,
+                "createdAt": "2020-07-22T20:10:54.000Z",
+                "updatedAt": "2020-07-22T20:10:54.000Z",
+                "Spot": {
+                    "id": 2,
+                },
             },
-        //...
-        }
+            //...
+            "myBookingsArray":[
+                //...
+            ]
+        },
+        "spotBookings":{
+                "1":{
+                "started":true,
+                "id": 1,
+                "startDate": "2021-01-02",
+                "endDate": "2021-01-10",
+                "spotId": 2,
+                "userId": 1,
+                "createdAt": "2020-07-22T20:10:54.000Z",
+                "updatedAt": "2020-07-22T20:10:54.000Z",
+                "Spot": {
+                    "id": 2,
+                },
+            },
+            //...
+            "spotBookingsArray":[
+                //...
+            ]
+        },
     }
 }
 ```
@@ -119,4 +203,3 @@
 ### DELETE a booking
   * User can cancel a not-started booking.
   * A successful message will be returned and leads the user to the mybooking page.
-  
